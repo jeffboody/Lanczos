@@ -308,6 +308,25 @@ when upsampled and downsampled by various factors.
 
 ![1D Sine Test](sine-test/sine-test.jpg?raw=true "1D Sine Test")
 
+Example: 1D Step Test
+---------------------
+
+Run the step-test example and use gnuplot to see how
+Lanczos resampling affects a simple one-dimensional signal
+when upsampled and downsampled by various factors.
+
+Note: Clamping was disabled to visualize "ringing" artifacts
+which are visible particularly around sharp edges.
+
+	cd step-test
+	./setup.sh
+	make -j4
+	./run.sh
+	gnuplot
+	> load "step-test.plot"
+
+![1D Step Test](step-test/step-test.jpg?raw=true "1D Step Test")
+
 References
 ----------
 
