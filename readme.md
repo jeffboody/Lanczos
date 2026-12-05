@@ -327,6 +327,24 @@ which are visible particularly around sharp edges.
 
 ![1D Step Test](step-test/step-test.jpg?raw=true "1D Step Test")
 
+Example: 2D Image Test
+---------------------
+
+Run the image-test example to compare resampling methods.
+
+	cd image-test
+	./setup.sh
+	make -j4
+	./image-test
+
+Gimp Cubic Resampling:
+
+![Gimp Cubic Resampling](image-test/tomato-256-cubic.png?raw=true "Gimp Cubic Resampling")
+
+Lanczos Resampling:
+
+![Lanczos Resampling](image-test/tomato-256-lanczos.png?raw=true "Lanczos Resampling")
+
 References
 ----------
 
